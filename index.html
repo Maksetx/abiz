@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Польовий абрис — 4624282200:01:003</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&family=PT+Sans:wght@400;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  @page { size: A4 portrait; margin: 0; }
+
+  @media print {
+    html, body { width: 210mm; height: 297mm; }
+    body { background: #fff; padding: 0; }
+    .page { box-shadow: none; margin: 0; padding: 10mm 12mm; width: 210mm; height: 297mm; }
+    .no-print { display: none !important; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+
+  body {
+    font-family: 'PT Sans', sans-serif;
+    font-size: 10pt;
+    color: #1a1a1a;
+    background: #d5d0ca;
+    display: flex;
+    justify-content: center;
+    padding: 16px;
+  }
+
+  .page {
+    width: 210mm;
+    height: 297mm;
+    background: #fff;
+    padding: 10mm 12mm;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .page::before {
+    content: '';
+    position: absolute;
+    top: 6mm; left: 6mm; right: 6mm; bottom: 6mm;
+    border: 1.8pt solid #1a1a1a;
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  h1 {
+    font-family: 'PT Serif', serif;
+    font-size: 14pt;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 1px;
+  }
+  h2 {
+    font-family: 'PT Serif', serif;
+    font-size: 10pt;
+    text-align: center;
+    font-weight: 400;
+    margin-bottom: 6px;
+    color: #333;
+  }
+
+  .info-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 8pt;
+    padding: 3px 0;
+    border-bottom: 0.5pt solid #ddd;
+  }
+  .info-label { color: #777; font-size: 7pt; }
+  .info-val { font-weight: 700; font-size: 8.5pt; }
+
+  .sketch-wrap {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 0;
+  }
+  .sketch-wrap svg { width: 100%; height: 100%; }
+
+  svg text { font-family: 'PT Sans', sans-serif; }
+
+  .tbl {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7.5pt;
+    margin-top: 4px;
+  }
+  .tbl th {
+    background: #222; color: #fff;
+    padding: 3px 4px; font-weight: 700;
+    text-align: center; font-size: 7pt;
+  }
+  .tbl td {
+    border: 0.5pt solid #aaa;
+    padding: 2px 4px; text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+  .tbl tr:nth-child(even) td { background: #f7f5f2; }
+
+  .neighbors { margin-top: 5px; font-size: 8pt; }
+  .neighbors h3 {
+    font-family: 'PT Serif', serif;
+    font-size: 8.5pt;
+    margin-bottom: 2px;
+    border-bottom: 0.7pt solid #222;
+    padding-bottom: 1px;
+  }
+  .nb-row { display: flex; gap: 5px; margin-bottom: 1px; }
+  .nb-seg { font-weight: 700; min-width: 50px; color: #1a56a8; }
+
+  .two-cols { display: flex; gap: 10px; margin-top: 4px; }
+  .two-cols > div { flex: 1; }
+
+  .legend-box {
+    font-size: 7pt;
+    padding: 4px 6px;
+    border: 0.5pt solid #ccc;
+    background: #fafaf8;
+  }
+  .leg-item { display: flex; align-items: center; gap: 5px; margin-bottom: 1px; }
+
+  .bottom-block {
+    margin-top: 5px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 7.5pt;
+    border-top: 0.7pt solid #222;
+    padding-top: 5px;
+  }
+  .sign-row { display: flex; align-items: flex-end; gap: 4px; margin-top: 6px; }
+  .sign-row .dots { flex: 1; border-bottom: 0.7pt dotted #888; min-width: 70px; }
+
+  .no-print {
+    position: fixed; top: 16px; right: 16px;
+    background: #222; color: #fff; border: none;
+    padding: 10px 22px; font-size: 12pt; cursor: pointer;
+    border-radius: 5px; font-family: 'PT Sans', sans-serif;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2); z-index: 100;
+  }
+  .no-print:hover { background: #444; }
+</style>
+</head>
+<body>
+
+<button class="no-print" onclick="window.print()">🖨 Зберегти PDF / Друк</button>
+
+<div class="page">
+  <h1>Польовий абрис</h1>
+  <h2>земельної ділянки кад. № 4624282200:01:003:</h2>
+
+  <div class="info-row">
+    <div>
+      <span class="info-label">Замовник</span><br>
+      <span class="info-val">гр. Дуда Олександр Михайлович</span>
+    </div>
+    <div style="text-align:center;">
+      <span class="info-label">Місце розташування</span><br>
+      <span class="info-val">с. Воютичі, Самбірський р-н, Львівська обл.</span>
+    </div>
+    <div style="text-align:right;">
+      <span class="info-label">Площа / Призначення</span><br>
+      <span class="info-val">0,1428 га / 02.01</span>
+    </div>
+  </div>
+
+  <!-- SVG SKETCH — viewBox expanded to fit scale bar -->
+  <div class="sketch-wrap">
+    <svg viewBox="-90 -10 580 560" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <marker id="arrN" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M1,7 L4,1 L7,7 L4,5.5 Z" fill="#222"/>
+        </marker>
+        <marker id="arrBlue" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto">
+          <path d="M0,6 L3,0 L6,6 L3,4.5 Z" fill="#1a56a8"/>
+        </marker>
+        <pattern id="hatch" patternUnits="userSpaceOnUse" width="10" height="10" patternTransform="rotate(45)">
+          <line x1="0" y1="0" x2="0" y2="10" stroke="#d4cfc5" stroke-width="0.5"/>
+        </pattern>
+      </defs>
+
+      <!-- North arrow -->
+      <g transform="translate(-35, 60)">
+        <line x1="0" y1="35" x2="0" y2="-15" stroke="#222" stroke-width="1.8" marker-end="url(#arrN)"/>
+        <text x="0" y="-20" font-size="12" font-weight="700" fill="#222" text-anchor="middle">Пн</text>
+        <line x1="-15" y1="12" x2="15" y2="12" stroke="#222" stroke-width="0.8"/>
+        <text x="-18" y="16" font-size="7" fill="#666">З</text>
+        <text x="14" y="16" font-size="7" fill="#666">С</text>
+        <text x="0" y="48" font-size="8" fill="#666" text-anchor="middle">Пд</text>
+      </g>
+
+      <!-- PLOT POLYGON -->
+      <polygon points="180,490 32,423 266,81 348,118" fill="#faf7ef" stroke="#222" stroke-width="2.2" stroke-linejoin="round"/>
+      <polygon points="180,490 32,423 266,81 348,118" fill="url(#hatch)" stroke="none"/>
+
+      <!-- Land use number -->
+      <text x="210" y="285" font-size="22" font-weight="700" fill="#444" text-anchor="middle">1</text>
+      <text x="210" y="305" font-size="9" fill="#999" text-anchor="middle">007.01</text>
+      <text x="210" y="318" font-size="8" fill="#999" text-anchor="middle">0,1428 га</text>
+
+      <!-- MEASUREMENT LABELS -->
+      <text x="95" y="468" font-size="11" fill="#c0392b" font-weight="700" transform="rotate(-25, 95, 468)">27,00</text>
+      <text x="120" y="240" font-size="11" fill="#c0392b" font-weight="700" transform="rotate(-67, 120, 240)">69,05</text>
+      <text x="300" y="86" font-size="11" fill="#c0392b" font-weight="700" transform="rotate(24, 300, 86)">15,00</text>
+      <text x="280" y="310" font-size="11" fill="#c0392b" font-weight="700" transform="rotate(66, 280, 310)">68,00</text>
+
+      <!-- TURNING POINTS -->
+      <circle cx="180" cy="490" r="5.5" fill="#fff" stroke="#222" stroke-width="2.2"/>
+      <circle cx="180" cy="490" r="2" fill="#c0392b"/>
+      <text x="194" y="506" font-size="12" font-weight="700" fill="#222">1</text>
+      <text x="194" y="520" font-size="13" font-weight="700" fill="#1a6b3c">А</text>
+
+      <circle cx="32" cy="423" r="5.5" fill="#fff" stroke="#222" stroke-width="2.2"/>
+      <circle cx="32" cy="423" r="2" fill="#c0392b"/>
+      <text x="8" y="418" font-size="12" font-weight="700" fill="#222">2</text>
+
+      <circle cx="266" cy="81" r="5.5" fill="#fff" stroke="#222" stroke-width="2.2"/>
+      <circle cx="266" cy="81" r="2" fill="#c0392b"/>
+      <text x="254" y="72" font-size="12" font-weight="700" fill="#222">3</text>
+      <text x="264" y="56" font-size="13" font-weight="700" fill="#1a6b3c">Б</text>
+
+      <circle cx="348" cy="118" r="5.5" fill="#fff" stroke="#222" stroke-width="2.2"/>
+      <circle cx="348" cy="118" r="2" fill="#c0392b"/>
+      <text x="358" y="114" font-size="12" font-weight="700" fill="#222">4</text>
+      <text x="362" y="132" font-size="13" font-weight="700" fill="#1a6b3c">В</text>
+
+      <!-- BLUE NEIGHBOR INDICATORS -->
+      <!-- Side 1→2: дорога -->
+      <line x1="100" y1="450" x2="112" y2="462" stroke="#1a56a8" stroke-width="1.8"/>
+      <line x1="106" y1="456" x2="30" y2="495" stroke="#1a56a8" stroke-width="1.2" stroke-dasharray="5,3" marker-end="url(#arrBlue)"/>
+      <text font-size="9.5" fill="#1a56a8" font-weight="700" font-style="italic" text-anchor="middle">
+        <tspan x="-10" y="505">Землі загального</tspan>
+        <tspan x="-10" dy="12">користування</tspan>
+        <tspan x="-10" dy="12">(дорога)</tspan>
+      </text>
+
+      <!-- Side 2→3: дорога -->
+      <line x1="143" y1="246" x2="155" y2="258" stroke="#1a56a8" stroke-width="1.8"/>
+      <line x1="149" y1="252" x2="50" y2="235" stroke="#1a56a8" stroke-width="1.2" stroke-dasharray="5,3" marker-end="url(#arrBlue)"/>
+      <text font-size="9.5" fill="#1a56a8" font-weight="700" font-style="italic" text-anchor="middle">
+        <tspan x="-8" y="220">Землі загального</tspan>
+        <tspan x="-8" dy="12">користування</tspan>
+        <tspan x="-8" dy="12">(дорога)</tspan>
+      </text>
+
+      <!-- Side 3→4: Біксовецька с/р -->
+      <line x1="301" y1="93" x2="313" y2="105" stroke="#1a56a8" stroke-width="1.8"/>
+      <line x1="307" y1="99" x2="355" y2="28" stroke="#1a56a8" stroke-width="1.2" stroke-dasharray="5,3" marker-end="url(#arrBlue)"/>
+      <text font-size="9.5" fill="#1a56a8" font-weight="700" font-style="italic" text-anchor="middle">
+        <tspan x="408" y="18">Землі Біксовецької</tspan>
+        <tspan x="408" dy="12">сільської ради</tspan>
+        <tspan x="408" dy="11" font-size="7.5">(кад. номер не визначено)</tspan>
+      </text>
+
+      <!-- Side 4→1: гр. Максимів В. -->
+      <line x1="258" y1="298" x2="270" y2="310" stroke="#1a56a8" stroke-width="1.8"/>
+      <line x1="264" y1="304" x2="380" y2="325" stroke="#1a56a8" stroke-width="1.2" stroke-dasharray="5,3" marker-end="url(#arrBlue)"/>
+      <text font-size="9.5" fill="#1a56a8" font-weight="700" font-style="italic" text-anchor="middle">
+        <tspan x="425" y="310">Землі</tspan>
+        <tspan x="425" dy="12">гр. Максимів В.</tspan>
+        <tspan x="425" dy="11" font-size="7.5">4624282200:01:003:0000</tspan>
+      </text>
+
+      <!-- Directional angles -->
+      <text x="195" y="486" font-size="7" fill="#888">294°15'05"</text>
+      <text x="8" y="440" font-size="7" fill="#888">034°15'54"</text>
+      <text x="275" y="76" font-size="7" fill="#888">114°15'38"</text>
+      <text x="355" y="140" font-size="7" fill="#888">204°15'27"</text>
+
+      <!-- SCALE BAR — moved inside visible area -->
+      <g transform="translate(80, 540)">
+        <line x1="0" y1="0" x2="60" y2="0" stroke="#222" stroke-width="1.5"/>
+        <line x1="0" y1="-4" x2="0" y2="4" stroke="#222" stroke-width="1.5"/>
+        <line x1="60" y1="-4" x2="60" y2="4" stroke="#222" stroke-width="1.5"/>
+        <line x1="30" y1="-3" x2="30" y2="3" stroke="#222" stroke-width="0.7"/>
+        <rect x="0" y="-3" width="30" height="3" fill="#222"/>
+        <text x="0" y="-8" font-size="7" text-anchor="middle" fill="#555">0</text>
+        <text x="30" y="-8" font-size="7" text-anchor="middle" fill="#555">5</text>
+        <text x="60" y="-8" font-size="7" text-anchor="middle" fill="#555">10 м</text>
+        <text x="90" y="2" font-size="9" fill="#333" font-weight="700">М 1:1000</text>
+      </g>
+    </svg>
+  </div>
+
+  <!-- COORD TABLE -->
+  <table class="tbl">
+    <thead>
+      <tr><th>№</th><th>X (північ), м</th><th>Y (схід), м</th><th>Довж., м</th><th>Дир. кут</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>5 494 256,391</td><td>4 651 030,120</td><td>27,00</td><td>294°15′05″</td></tr>
+      <tr><td>2</td><td>5 494 267,484</td><td>4 651 005,496</td><td>69,05</td><td>034°15′54″</td></tr>
+      <tr><td>3</td><td>5 494 324,568</td><td>4 651 044,385</td><td>15,00</td><td>114°15′38″</td></tr>
+      <tr><td>4</td><td>5 494 318,403</td><td>4 651 058,064</td><td>68,00</td><td>204°15′27″</td></tr>
+      <tr style="border-top:1pt solid #222;"><td>1</td><td>5 494 256,391</td><td>4 651 030,120</td><td colspan="2" style="font-weight:700;">Периметр: 179,05 м</td></tr>
+    </tbody>
+  </table>
+
+  <div class="two-cols">
+    <!-- NEIGHBORS -->
+    <div class="neighbors">
+      <h3>Опис суміжників</h3>
+      <div class="nb-row"><span class="nb-seg">від А до Б</span><span>— Землі загального користування (дорога)</span></div>
+      <div class="nb-row"><span class="nb-seg">від Б до В</span><span>— Землі Біксовецької сільської ради (кад. номер не визначено)</span></div>
+      <div class="nb-row"><span class="nb-seg">від В до А</span><span>— Землі гр. Максимів В. (кад. номер 4624282200:01:003:0000)</span></div>
+    </div>
+
+    <!-- LEGEND -->
+    <div class="legend-box">
+      <div style="font-weight:700;margin-bottom:3px;">Умовні позначення:</div>
+      <div class="leg-item">
+        <svg width="28" height="8"><line x1="0" y1="4" x2="28" y2="4" stroke="#222" stroke-width="2"/></svg>
+        <span>— межа земельної ділянки</span>
+      </div>
+      <div class="leg-item">
+        <svg width="28" height="12"><circle cx="7" cy="6" r="4" fill="#fff" stroke="#222" stroke-width="1.5"/><circle cx="7" cy="6" r="1.5" fill="#c0392b"/></svg>
+        <span>— поворотні точки</span>
+      </div>
+      <div class="leg-item">
+        <svg width="28" height="10"><text x="0" y="9" font-size="9" fill="#c0392b" font-weight="700" font-family="PT Sans">27,00</text></svg>
+        <span>— міри ліній, м</span>
+      </div>
+      <div class="leg-item">
+        <svg width="28" height="8"><line x1="0" y1="4" x2="22" y2="4" stroke="#1a56a8" stroke-width="1.2" stroke-dasharray="4,2"/><polygon points="22,1 28,4 22,7" fill="#1a56a8"/></svg>
+        <span>— напрямок до суміжника</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="bottom-block">
+    <div>
+      <div class="sign-row"><span>Виконав: О.В. Ватаманюк</span><span class="dots"></span></div>
+      <div class="sign-row" style="margin-top:4px;"><span>Перевірив: О.В. Ватаманюк</span><span class="dots"></span></div>
+    </div>
+    <div style="text-align:right;">
+      <span class="info-label">Масштаб</span><br>
+      <span class="info-val">1 : 1000</span><br>
+      <span class="info-label">Самбірський РВВ Львівської РФ "ЦДЗК"</span><br>
+      <span class="info-val">«28» березня 2025 р.</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
